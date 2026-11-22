@@ -23,6 +23,7 @@
 | [0036-valid-sudoku](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0037-sudoku-solver/) | Hard |
 | [0046-permutations](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0046-permutations/) | Medium |
+| [0048-rotate-image](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0048-rotate-image/) | Medium |
 | [0055-jump-game](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0057-insert-interval/) | Medium |
 | [0064-minimum-path-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0064-minimum-path-sum/) | Medium |
@@ -70,6 +71,7 @@
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0037-sudoku-solver/) | Hard |
+| [0048-rotate-image](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0048-rotate-image/) | Medium |
 | [0064-minimum-path-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0064-minimum-path-sum/) | Medium |
 | [0221-maximal-square](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0221-maximal-square/) | Medium |
 | [0542-01-matrix](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0542-01-matrix/) | Medium |
@@ -78,6 +80,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0029-divide-two-integers/) | Medium |
+| [0048-rotate-image](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0048-rotate-image/) | Medium |
 | [0060-permutation-sequence](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0060-permutation-sequence/) | Hard |
 | [0067-add-binary](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0067-add-binary/) | Easy |
 | [0070-climbing-stairs](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0070-climbing-stairs/) | Easy |
