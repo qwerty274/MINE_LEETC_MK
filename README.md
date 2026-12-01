@@ -95,6 +95,7 @@
 | [0507-perfect-number](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0507-perfect-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0908-smallest-range-i](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0908-smallest-range-i/) | Easy |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -118,6 +119,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1492-the-kth-factor-of-n/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -126,6 +128,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/4012-count-of-unfinished-tasks-after-each-shift/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -282,4 +285,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0547-number-of-provinces/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
