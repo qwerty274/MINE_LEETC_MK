@@ -144,6 +144,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0027-remove-element/) | Easy |
+| [0125-valid-palindrome](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0283-move-zeroes/) | Easy |
@@ -158,6 +159,7 @@
 | [0020-valid-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0022-generate-parentheses/) | Medium |
 | [0067-add-binary](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0067-add-binary/) | Easy |
+| [0125-valid-palindrome](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0125-valid-palindrome/) | Easy |
 | [0224-basic-calculator](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0224-basic-calculator/) | Hard |
 | [0541-reverse-string-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0541-reverse-string-ii/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0657-robot-return-to-origin/) | Easy |
