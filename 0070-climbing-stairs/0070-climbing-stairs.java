@@ -1,52 +1,20 @@
-import java.util.*;
-
 class Solution {
-    // Counts paths and stores calculated results.
-    private int solve(int step, int[] dp) {
-        // Ground level completes one valid sequence.
-        if (step == 0) {
-            return 1;
-        }
+    static int[] dp;
 
-        // A negative step cannot complete a valid sequence.
-        if (step < 0) {
-            return 0;
-        }
-
-        // A saved count avoids repeated recursive work.
-        if (dp[step] != -1) {
-            return dp[step];
-        }
-
-        // A 1-step final jump starts one step below.
-        int oneStepJump = solve(step - 1, dp);
-
-        // A 2-step final jump starts two steps below.
-        int twoStepJump = solve(step - 2, dp);
-
-        // The full count joins both final-jump groups.
-        dp[step] = oneStepJump + twoStepJump;
-
-        // The saved count finishes the current state.
-        return dp[step];
-    }
-
-    // Returns the count using memoized recursion.
     public int climbStairs(int n) {
-        // Minus one marks every uncalculated state.
-        int[] dp = new int[n + 1];
-        Arrays.fill(dp, -1);
+        dp=new int[n+1];
+        Arrays.fill(dp,-1);
+        return solve(n);
+    }
+    static int solve(int n){
+        int w=0;
+        if(n==0) return 1;
+        if(n<0) return 0;
+        if(dp[n]!=-1) return dp[n];
 
-        // Target state n represents the full staircase.
-        return solve(n, dp);
+        int one=solve(n-1);
+        int two=solve(n-2);
+        return dp[n]=one+two;
+
     }
 }
-
-// // Driver code
-// public class Main {
-//     public static void main(String[] args) {
-//         int n = 4;
-//         Solution obj = new Solution();
-//         System.out.println(obj.climbStairs(n));
-//     }
-// }
