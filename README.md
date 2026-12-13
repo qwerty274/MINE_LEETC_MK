@@ -59,6 +59,7 @@
 | [0022-generate-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0055-jump-game/) | Medium |
+| [0062-unique-paths](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0118-pascals-triangle/) | Easy |
@@ -91,6 +92,7 @@
 | [0029-divide-two-integers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0029-divide-two-integers/) | Medium |
 | [0048-rotate-image](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0048-rotate-image/) | Medium |
 | [0060-permutation-sequence](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0060-permutation-sequence/) | Hard |
+| [0062-unique-paths](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0062-unique-paths/) | Medium |
 | [0067-add-binary](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0067-add-binary/) | Easy |
 | [0070-climbing-stairs](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0189-rotate-array/) | Medium |
@@ -302,6 +304,7 @@
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0062-unique-paths/) | Medium |
 | [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
 ## Least Common Multiple
 | Problem Name | Difficulty |
