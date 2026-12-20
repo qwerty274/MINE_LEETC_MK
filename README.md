@@ -28,6 +28,7 @@
 | [0055-jump-game](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0057-insert-interval/) | Medium |
 | [0064-minimum-path-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0064-minimum-path-sum/) | Medium |
+| [0078-subsets](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0078-subsets/) | Medium |
 | [0118-pascals-triangle](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -181,6 +182,7 @@
 | [0022-generate-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0022-generate-parentheses/) | Medium |
 | [0037-sudoku-solver](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0037-sudoku-solver/) | Hard |
 | [0046-permutations](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0046-permutations/) | Medium |
+| [0078-subsets](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0078-subsets/) | Medium |
 ## Prime Factorization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -219,6 +221,7 @@
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0067-add-binary/) | Easy |
+| [0078-subsets](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0078-subsets/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
