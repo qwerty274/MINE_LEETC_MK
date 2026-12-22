@@ -22,6 +22,7 @@
 | [0027-remove-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0027-remove-element/) | Easy |
 | [0036-valid-sudoku](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0037-sudoku-solver/) | Hard |
+| [0039-combination-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0053-maximum-subarray/) | Medium |
@@ -181,6 +182,7 @@
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0022-generate-parentheses/) | Medium |
 | [0037-sudoku-solver](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0037-sudoku-solver/) | Hard |
+| [0039-combination-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0078-subsets/) | Medium |
 ## Prime Factorization
