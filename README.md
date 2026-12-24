@@ -33,6 +33,7 @@
 | [0118-pascals-triangle](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0169-majority-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0198-house-robber/) | Medium |
 | [0221-maximal-square](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0221-maximal-square/) | Medium |
@@ -145,6 +146,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0169-majority-element/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0455-assign-cookies/) | Easy |
@@ -202,6 +204,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0036-valid-sudoku](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0037-sudoku-solver/) | Hard |
+| [0169-majority-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0202-happy-number/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -229,6 +232,7 @@
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0053-maximum-subarray](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0053-maximum-subarray/) | Medium |
+| [0169-majority-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0169-majority-element/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -243,6 +247,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0169-majority-element/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -327,4 +332,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1201-ugly-number-iii/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
