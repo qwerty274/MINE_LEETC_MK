@@ -9,6 +9,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0206-reverse-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -17,6 +18,7 @@
 | [0060-permutation-sequence](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0060-permutation-sequence/) | Hard |
 | [0206-reverse-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0206-reverse-linked-list/) | Easy |
 | [0224-basic-calculator](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0224-basic-calculator/) | Hard |
+| [0234-palindrome-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0326-power-of-three](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0326-power-of-three/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -167,6 +169,7 @@
 | [0125-valid-palindrome](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0202-happy-number/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0283-move-zeroes/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0455-assign-cookies](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0455-assign-cookies/) | Easy |
@@ -203,6 +206,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0020-valid-parentheses/) | Easy |
 | [0224-basic-calculator](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0224-basic-calculator/) | Hard |
+| [0234-palindrome-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0739-daily-temperatures](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0739-daily-temperatures/) | Medium |
 | [0856-score-of-parentheses](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0856-score-of-parentheses/) | Medium |
 ## Hash Table
