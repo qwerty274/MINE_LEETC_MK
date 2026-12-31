@@ -50,6 +50,7 @@
 | [0860-lemonade-change](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0860-lemonade-change/) | Easy |
 | [0867-transpose-matrix](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0867-transpose-matrix/) | Easy |
 | [0908-smallest-range-i](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0908-smallest-range-i/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -151,6 +152,7 @@
 | [0435-non-overlapping-intervals](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0455-assign-cookies/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -165,6 +167,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0455-assign-cookies](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0455-assign-cookies/) | Easy |
 | [0541-reverse-string-ii](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0541-reverse-string-ii/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## String
 | Problem Name | Difficulty |
