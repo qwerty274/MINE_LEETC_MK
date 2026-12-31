@@ -7,11 +7,13 @@
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0206-reverse-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0206-reverse-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0060-permutation-sequence](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0060-permutation-sequence/) | Hard |
+| [0206-reverse-linked-list](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0206-reverse-linked-list/) | Easy |
 | [0224-basic-calculator](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0224-basic-calculator/) | Hard |
 | [0326-power-of-three](https://github.com/qwerty274/MINE_LEETC_MK/tree/main/0326-power-of-three/) | Easy |
 ## Array
